@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center"><strong>Three shortcuts on the Vivo S1’s left-side Smart Button.</strong></p>
-<p align="center">Version 1.1 · Vivo S1 (1907) · No root · Works offline</p>
+<p align="center">Version 1.1 · Vivo S1 (1907) · No root · Works offline · <a href="LICENSE">MIT License</a></p>
 <p align="center"><a href="https://github.com/vinayakpawar777/Sidepress/releases/download/v1.1/Sidepress-v1.1.apk"><strong>Download APK · v1.1</strong></a> · <a href="https://github.com/vinayakpawar777/Sidepress/releases/tag/v1.1">Release notes &amp; checksum</a> · <a href="#build-and-install">Build from source</a> · <a href="#privacy-and-permissions">Privacy</a></p>
 
 Sidepress gives the Vivo S1’s dedicated Assistant button a new job. Tap once to open the dialer, twice to toggle the flashlight, or three times to open Instagram. Those are the shortcuts shown below. You can change each one independently.
