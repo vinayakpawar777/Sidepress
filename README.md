@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Three shortcuts on the Vivo S1’s left-side Smart Button.</strong></p>
 <p align="center">Version 1.1 · Vivo S1 (1907) · No root · Works offline</p>
-<p align="center"><a href="#quick-start">Quick start</a> · <a href="#build-and-install">Build and install</a> · <a href="#privacy-and-permissions">Privacy</a> · <a href="#troubleshooting">Troubleshooting</a></p>
+<p align="center"><a href="https://github.com/vinayakpawar777/Sidepress/releases/download/v1.1/Sidepress-v1.1.apk"><strong>Download APK · v1.1</strong></a> · <a href="https://github.com/vinayakpawar777/Sidepress/releases/tag/v1.1">Release notes &amp; checksum</a> · <a href="#build-and-install">Build from source</a> · <a href="#privacy-and-permissions">Privacy</a></p>
 
 Sidepress gives the Vivo S1’s dedicated Assistant button a new job. Tap once to open the dialer, twice to toggle the flashlight, or three times to open Instagram. Those are the shortcuts shown below. You can change each one independently.
 
@@ -19,8 +19,8 @@ Sidepress gives the Vivo S1’s dedicated Assistant button a new job. Tap once t
 
 ## Quick start
 
-1. [Build and install the APK](#build-and-install), then open **Sidepress**.
-2. Tap **Button input → Accessibility**. Find **Sidepress** in Android’s accessibility settings and enable it.
+1. [Download the signed APK](https://github.com/vinayakpawar777/Sidepress/releases/download/v1.1/Sidepress-v1.1.apk) on your phone, open it and follow Android’s installation prompts. No computer or USB debugging is needed.
+2. Open **Sidepress** and tap **Button input → Accessibility**. Find **Sidepress** in Android’s accessibility settings and enable it.
 3. Return to Sidepress. Turn on the top switch and **Test mode**. Try one, two and three quick taps. The status panel shows the last gesture and its time.
 4. Tap a gesture card and choose an action. **Open another app** lets you search by name or package.
 5. Turn off **Test mode** to run your shortcuts. The top switch pauses them all without clearing your choices.
@@ -50,7 +50,7 @@ Sidepress gives the Vivo S1’s dedicated Assistant button a new job. Tap once t
 
 ## Build and install
 
-The repository contains source code. The Windows build uses the Android SDK directly, without Gradle.
+The Windows build uses the Android SDK directly, without Gradle. Local builds use a different signing key from the GitHub release. Android cannot install one over the other. Record your shortcuts before switching, as uninstalling clears the app’s local backup too.
 
 **Requirements** · PowerShell 7.3 or newer, JDK 17, Android SDK Platform 35, Build Tools 35.0.0 and Platform Tools. Set `JAVA_HOME` and `ANDROID_HOME` to your JDK and SDK folders. Put `adb` on your PATH.
 

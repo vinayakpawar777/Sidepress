@@ -12,3 +12,4 @@ local.properties
 *.iml
 *.log
 env.ps1
+/.signing/
